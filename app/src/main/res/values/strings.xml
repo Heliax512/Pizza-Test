@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Pizza Test</string>
+    <string name="error_title">Something went wrong</string>
+    <string name="error_network">Check your internet connection and try again.</string>
+    <string name="error_empty">No pizzas available right now.</string>
+    <string name="error_http">Server error (%1$d). Please try again later.</string>
+    <string name="error_unknown">An unexpected error occurred. Please try again.</string>
+    <string name="retry">Retry</string>
+    <string name="image_load_error">Failed to load image</string>
+</resources>
